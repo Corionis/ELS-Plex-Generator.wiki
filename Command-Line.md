@@ -33,9 +33,3 @@ input filename is used certain values are copied to the output file. Those are:
  * key, default generated UUID on every run of this program
  * case_sensitive, default Windows = false, others = true
  * ignore_patterns, default desktop.ini, Thumbs.db
-
-If this utility is being run on the same computer as Plex Media Server the hostname or IP address
-may be omitted, but :port is required, example:
-```
-  java -jar ELS-Plex-Generator.jar :32400 syMEox_DcT_4aIXfy3-J publisher.json
-```
