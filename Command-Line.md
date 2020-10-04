@@ -27,7 +27,7 @@ For the X-Plex-Token see [Finding an authentication token / X-Plex-Token](https:
 If a -i input filename is specified it must be an ELS publisher file in JSON format. When an
 input filename is used certain values are copied to the output file. Those are:
  * description, default Plex Media Server name
- * host, default the --server argument to this program
+ * host, default the -s | --server argument to this program
  * listen, if present, no default
  * terminal_allowed, default true
  * key, default generated UUID on every run of this program
