@@ -1,4 +1,4 @@
-ELS-Plex-Generator is distributed as a single Java jar file.
+The ELS-Plex-Generator is distributed as a single Java jar file.
 
 # Requirements
  * Supported operating systems:
